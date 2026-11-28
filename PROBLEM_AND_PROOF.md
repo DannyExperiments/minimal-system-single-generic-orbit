@@ -1,0 +1,5 @@
+# Problem and proof
+
+Deka asks whether a minimal topological dynamical system can have an invariant measure with countably infinitely many generic points. Here a generic point is defined using its forward empirical measures. [Question 3.3.7, page 23](https://ruj.uj.edu.pl/server/api/core/bitstreams/6877d7ea-2501-4a20-88ab-e487d661420d/content#page=25)
+
+The marked system is built from three block types. Two are increasingly pure in distinct symbols, and their empirical measures converge to different limits. The third contains a distinguished central copy of its predecessor and a forward tail of balanced pairs. This produces a point generic for the mean of the two measures. A generic point must stay in the central block at every sufficiently high level, because leaving it infinitely often forces a biased window whose starting position is at most its length. The unique central children then determine every position and row up to one integer translation. [Complete proof](proof/PROOF.md) · [Paper](paper/main.pdf)

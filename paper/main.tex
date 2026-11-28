@@ -1,0 +1,198 @@
+\documentclass[11pt,a4paper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb}
+\raggedbottom
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{8}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Gen}{\operatorname{Gen}}
+\title{A minimal system with a single orbit of generic points}
+\date{}
+\begin{document}
+\begin{abstract}
+We construct a compact metrizable minimal homeomorphism and an invariant probability whose forward generic points constitute a single infinite two-sided orbit. Two families of words approach different invariant measures. A distinguished nested sequence of central blocks generates one orbit generic for their mean. Every point outside this orbit encounters arbitrarily long biased windows sufficiently close to its time origin to preclude genericity. This answers Question 3.3.7 in Deka's dissertation and gives a minimal system in which a set of generic points is properly $F_\sigma$.
+\end{abstract}
+\maketitle
+A point $y$ is generic for a probability $\mu$ if, for every real-valued
+$f\in C(X)$, the averages $N^{-1}\sum_{k=0}^{N-1} f(T^k y)$ converge
+to $\mu(f)=\int f\,d\mu$. Denote the set of these points by $\Gen(\mu)$.
+Deka \cite[Question 3.3.7, p.~23]{deka} asked whether this set can
+be countably infinite in a minimal system.
+\begin{theorem}
+There are a compact metrizable space $X$, a minimal homeomorphism $T$,
+a nonergodic invariant probability $\mu$ on $X$, and $x_*\in X$ such that
+$\Gen(\mu)=\{T^j x_*:j\in\mathbb Z\}$ is infinite.
+\end{theorem}
+
+\section{A marked hierarchy}
+Start with words $A_0=0$, $B_0=1$, $C_0=01$. Write
+$L_n=|A_n|=|B_n|$ and $M_n=|C_n|$. Use concatenation powers to form
+\[
+ \begin{aligned}
+ A_{n+1}&=A_n^{R_n}B_nC_n,&
+ B_{n+1}&=B_n^{R_n}A_nC_n,\\
+ C_{n+1}&=A_n^{P_n}C_n(A_nB_n)^{Q_n}.
+ \end{aligned}
+\]
+Choose $R_n$ first and then $P_n,Q_n$ so that
+\begin{equation}\label{rates}
+ \frac{L_n+M_n}{L_{n+1}}\le 2^{-n-6},\qquad
+ P_nL_n\ge L_{n+1},\qquad
+ 2Q_nL_n\ge 2^{n+1}L_{n+1}.
+\end{equation}
+Indeed $L_{n+1}=(R_n+1)L_n+M_n$ and
+$M_{n+1}=(P_n+2Q_n)L_n+M_n$. One may take $R_n$ to be the ceiling of
+$2^{n+6}(L_n+M_n)/L_n$, $P_n$ the ceiling of $L_{n+1}/L_n$, and $Q_n$
+the ceiling of $2^{n+1}L_{n+1}/(2L_n)$. In particular $L_n$ grows
+at least geometrically and $L_{n-1}/L_n\to0$.
+
+An array has a binary letter at each position in $\mathbb Z$ and an
+extra row for each level $n\ge0$. At a position belonging to a level
+$n$ block, its level $n$ mark records the block type $A,B,C$ and its
+offset from the left end, starting at zero. Each row thus has a finite
+alphabet. A word at level $n$ determines a finite array fragment of all
+rows up to $n$, using the stipulated subdivisions at lower levels.
+
+Identify $C_n$ with the unique designated level $n$ block of type $C$
+inside $C_{n+1}$. Put the origin at the left end of the distinguished
+$C_0$. At enlargement $n$ the extension adds $P_n L_n$ positions on
+the left and $2Q_n L_n$ on the right. Both margins diverge. The nested
+fragments agree on previously defined coordinates and determine a full
+array $x_*$. Let $X$ be the closure of its two-sided orbit under the
+left shift $T$. The ambient product has countably many finite discrete
+coordinates, so $X$ is compact metrizable and $T$ restricts to a
+homeomorphism of $X$.
+
+In $x_*$ each nonfinal offset is followed by the next offset of the
+same type, and a final offset is followed by a zero offset. The letter
+row and adjacent block rows agree with their prescribed subdivisions.
+Each fixed instance of these conditions uses only finitely many
+coordinates. All therefore hold throughout $X$. Every array in $X$
+has coherent block partitions at all levels.
+
+For minimality, fix a nonempty cylinder in $X$. Some shift of $x_*$
+realizes its defining pattern. Choose $m$ large enough that a distinguished
+$C_m$ contains this occurrence and includes all inspected rows.
+Each level $m+1$ block contains a $C_m$, hence a copy of the pattern.
+At the fixed level $m+1$ block lengths are bounded, so occurrences
+have bounded gaps in $x_*$. There is a common finite time $K$ such
+that every orbit translate visits the cylinder in forward time at most
+$K$. This hitting condition is a finite union of clopen sets and thus
+holds on the orbit closure. Since cylinders form a basis, $T$ is minimal.
+
+\section{Two invariant measures and their mean}
+Take a cylinder indicator $f$, defined by a finite pattern using positions
+in $[-q,q]$ and finitely many marked rows. For all sufficiently large $n$
+the pattern can also be tested on the periodic repetitions of the
+marked fragments $A_n$ and $B_n$ in the inspected rows, regardless of
+admissibility in higher rows. Denote the respective period averages by
+$a_n(f)$ and $b_n(f)$. In the run $A_n^{R_n}$ of $A_{n+1}$, at most
+$2q$ centers near its ends disagree with the corresponding periodic
+test. The rest of $A_{n+1}$ has length $L_n+M_n$. Thus
+\[
+ |a_{n+1}(f)-a_n(f)|\le
+ 2\|f\|_\infty (L_n+M_n+2q)/L_{n+1}.
+\]
+The same estimate holds for $b_n(f)$. These errors are summable by
+\eqref{rates} and geometric growth. On an actual occurrence of a level
+$n$ block of type $A$ or $B$, only the centers within $q$ of its two
+ends can disagree with the periodic test. The error in its mean is
+at most $4q\|f\|_\infty/L_n$, uniformly over occurrences.
+
+Take empirical measures on orbit segments corresponding to such actual
+occurrences, one of each type at every level. Compactness of the
+probabilities on $X$ gives weak subsequential limits. The preceding
+estimates determine their integrals for every cylinder indicator.
+Finite linear combinations of those indicators are uniformly dense
+in $C(X)$, so the limits are unique for each type. Denote them
+by $\mu_A,\mu_B$. Shifting an empirical measure of length $L_n$
+changes its integral on a unit-bounded test by at most $2/L_n$.
+Thus both measures are invariant.
+
+Let $g(y)$ be the bottom letter of $y$ at the origin. In
+$A_{n+1}$ the proportion of ones exceeds that of $A_n$ by at most
+$(L_n+M_n)/L_{n+1}$, and the same bound holds for the possible
+increase in zeros in $B_{n+1}$. Summing \eqref{rates} from initially
+pure words gives at most $1/32$ ones in proportion in every $A_n$ and
+at least $31/32$ in every $B_n$. Consequently $\mu_A\ne\mu_B$, and
+\[
+ \mu=\tfrac12(\mu_A+\mu_B),\qquad
+ \tfrac{31}{64}\le\mu(g)\le\tfrac{33}{64}.
+\]
+The measure $\mu$ is nonergodic, since an ergodic invariant probability
+is an extreme point of the convex set of invariant probabilities.
+
+Starting at the origin, $x_*$ reads $C_0$ followed successively by
+the stages $(A_nB_n)^{Q_n}$. The two terms of each pair have equal
+length. On every complete pair in stage $n$ the $f$-average therefore
+tends uniformly to $\mu(f)$ as $n\to\infty$. A prefix ending in stage
+$n\ge1$ already contains the preceding stage of length
+$2Q_{n-1}L_{n-1}\ge2^nL_n$. Its final incomplete pair of length
+less than $2L_n$ is a proportion at most $2^{1-n}$. The first finitely
+many stages have negligible weight as the prefix length tends to
+infinity. This proves convergence of all prefix averages on cylinder
+indicators and then on $C(X)$. Thus $x_*$ is generic for $\mu$.
+Every fixed integer translate shares this property, by the endpoint
+estimate for translated sums.
+
+\section{Excluding other generic points}
+Suppose the origin of $y\in X$ lies in a block of type $A$ or $B$ at
+infinitely many levels $n$. For each such $n$ the next level $n$ block
+starts at a position $1\le j_n\le L_n$. In the first $L_n$ positions
+of that block the mean of $g$ is at most $1/32$ if the block has type
+$A$, and at least $31/32$ for type $B$. For type $C$ and $n\ge1$,
+its initial run of copies of $A_{n-1}$ has length at least $L_n$ by
+\eqref{rates}. At most one incomplete copy occurs in the sampled
+prefix, so its average is at most $1/32+L_{n-1}/L_n$.
+All three possibilities remain a fixed distance from $\mu(g)$ for
+sufficiently large $n$.
+
+For a generic point, however, the prefix sums have the form
+$S(m)=m\mu(g)+e(m)$ with $e(m)=o(m)$. In particular
+$\max_{0\le m\le 2L}|e(m)|/L\to0$: split the maximum at any fixed
+threshold beyond which $|e(m)|\le\varepsilon m$, then let
+$\varepsilon\downarrow0$. The mean on the window starting at $j_n$
+therefore satisfies
+\[
+ \left|\frac{S(j_n+L_n)-S(j_n)}{L_n}-\mu(g)\right|
+ \le \frac{2}{L_n}\max_{0\le m\le2L_n}|e(m)| \longrightarrow 0.
+\]
+This contradicts the biased windows above.
+
+Hence for any generic $y$ the origin belongs to a $C_n$ block at every
+level $n$ from some $n_0$ onwards. Choose the shift of $x_*$ that places
+the origin at the same offset in its distinguished $C_{n_0}$. In either
+array, the containing $C_n$ must be the unique type-$C$ child of its
+$C_{n+1}$ parent. Thus each next offset is fixed by adding $P_nL_n$.
+The two arrays agree on the resulting marked fragments at every level.
+The margins on both sides diverge and all rows are eventually included.
+Therefore $y$ equals the chosen shift. Finally, a finite orbit of $x_*$
+would make its closure a finite cycle with just one invariant probability,
+contradicting $\mu_A\ne\mu_B$. This proves the theorem.
+
+\paragraph{Consequence.}
+The generic orbit is dense by minimality. An infinite minimal compact
+system has no isolated points: if one point is isolated, minimality
+places every point on its orbit, so the space is discrete and compact,
+hence finite. The countable orbit is therefore meager and $F_\sigma$.
+A dense $G_\delta$ in a Baire space is comeager. Hence the orbit is
+not $G_\delta$, answering the question of Kwietniak~\cite{mo}.
+
+\paragraph{Prior work and scope.}
+Chaika and Masur~\cite{cm} constructed a point generic for a nonergodic
+measure in a minimal interval exchange using nested towers and prefix
+control. Their theorem leaves the cardinality of the entire generic
+set undetermined. Deka et al.~\cite[Theorem 35]{djkm} use an Oxtoby
+system for an ergodic measure with a different Borel complexity.
+Our exclusion uses the marked partitions as coordinates in $X$.
+The generic fiber of the unmarked binary factor is a separate question.
+
+\paragraph{Review.} The analytic proof and its literature context were
+internally reviewed with AI assistance under human direction. The work
+has not undergone external peer review.
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

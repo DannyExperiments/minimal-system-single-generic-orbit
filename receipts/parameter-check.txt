@@ -1,0 +1,1 @@
+Exact checks passed on 100 transitions; level-100 L has 10504 bits.

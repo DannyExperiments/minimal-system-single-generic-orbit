@@ -1,0 +1,2 @@
+'SingleGenericOrbit.windowBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleGenericOrbit.biasedWindowsExcludePrefixBounds' depends on axioms: [propext, Classical.choice, Quot.sound]

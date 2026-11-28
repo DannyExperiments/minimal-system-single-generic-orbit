@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research record when referring to the result."
+title: "A minimal system with a single orbit of generic points"
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+doi: "10.5281/zenodo.24636060"
+repository-code: "https://github.com/DannyExperiments/minimal-system-single-generic-orbit"
+keywords:
+  - topological dynamics
+  - generic points
+  - minimal homeomorphism
+  - invariant measures
+  - Borel complexity

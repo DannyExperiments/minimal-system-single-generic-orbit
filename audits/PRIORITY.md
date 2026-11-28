@@ -1,0 +1,7 @@
+# Prior work and scope
+
+Search reviewed 29 November 2026. No earlier answer to Deka’s exact countability question was located among the reviewed sources. Confidence is moderate in historical priority.
+
+Chaika–Masur already used nested towers and intermediate-prefix control to exhibit a point generic for a nonergodic measure. Their Theorem 1 does not characterize all generic points of that measure. Deka–Jackson–Kwietniak–Mance's Oxtoby construction concerns an ergodic measure with a generic set of different Borel complexity. Counts of generic measures in one system likewise count a different object. The new claim under review is the exact description of a single measure’s entire generic set. The search included these references, Bratteli–Vershik systems, interval exchanges, minimal subshifts, and the proper Fσ generic-set question. The scope does not include the unmarked binary factor. [Chaika–Masur, Theorem 1 and §3](https://arxiv.org/pdf/1410.1576) · [Deka et al., Theorem 35](https://arxiv.org/pdf/2210.08937) · [Cyr–Kra](https://doi.org/10.4171/JEMS/838)
+
+The same example answers Kwietniak’s public 2024 question. The generic orbit is countable and dense. The infinite minimal compact space has no isolated points. The orbit is therefore meager and Fσ, and Baire's theorem rules out a dense Gδ orbit. This consequence follows directly from the same construction. [Kwietniak’s question](https://mathoverflow.net/questions/481312/borel-complexity-of-the-set-of-generic-points-for-an-invariant-measure-in-a-mini)
